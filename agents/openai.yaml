@@ -1,0 +1,14 @@
+interface:
+  display_name: Meow Image
+  short_description: Match cats to people by pose, scale and styling
+  default_prompt: Use $meow-image to turn the people in my photo into cats while preserving
+    their poses and setting.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
